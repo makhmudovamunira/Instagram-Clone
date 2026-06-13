@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Django
+db.sqlite3
+*.sqlite3
+
+# Environment variables
+.env
+.env.*
+
+# Media files (foydalanuvchi yuklagan rasmlar)
+media/
+
+# Static files collectstatic yaratadigan papka
+staticfiles/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_StoreS
+Thumbs.db
+
+# Pytest
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Migrations (agar migratsiyalarni GitHubga yuklamoqchi bo'lsangiz bu qatorlarni olib tashlang)
+# **/migrations/
+# !**/migrations/__init__.py
